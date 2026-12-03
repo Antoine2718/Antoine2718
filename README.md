@@ -52,7 +52,8 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 - **B.Sc. in Pure Mathematics (Third Year)** — *University of Tours*
   - **Focus:** Measure Theory, Topology, Abstract Algebra, Probability Theory.
-  - **Academic Performance:** Ranked **5th/45** in 2nd year with Highest Honors (Très Bien) and **6th/63** in 1st year Math Major, Computer Science Minor with Honors (Bien).
+  - Second year: Highest Honors (Ranked 5th/45)
+  - First year (Math major, Computer Science minor): Honors (Ranked 6th/63)
 
 - **Auditing Student in Physics (Third Year)** — *University of Tours*
   - Building a strong foundation in applied physics and engineering principles.
