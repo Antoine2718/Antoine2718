@@ -24,6 +24,15 @@ My favorite quote:
 - **ML & Python Scientific:** PyTorch, NumPy, SciPy, Matplotlib
 - **Modeling & Simulation:** MATLAB, Simulink
 
+### 🧐 Philosophy at the age of AI
+
+I rely on LLMs to write code, run tests, and handle commits, but my real job is to steer the design—giving the models the right context on the architecture and theory I'm implementing, reviewing their diffs (just because code runs doesn't mean it's actually correct), checking the impact of their changes, and taking their work further.
+
+A program running without errors doesn't mean it's bug-free. Deeply understanding the code remains essential for three main reasons:
+- **Debugging**: How can you fix an issue if you don't understand how the system actually works under the hood?
+- **Creativity**: The less you understand what you're building, the harder it is to maintain a big-picture vision and come up with original solutions.
+- **Purpose (most important in my opinion)**: What is the point of building something you don't understand, in an era where simply getting from point A to point B is no longer the hard part?
+
 <br>
   
 
