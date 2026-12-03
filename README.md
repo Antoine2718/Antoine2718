@@ -26,7 +26,7 @@ My favorite quote:
 
 ### 🧐 Philosophy at the age of AI
 
-I rely on LLMs to write code, run tests, and handle commits, but my real job is to steer the design—giving the models the right context on the architecture and theory I'm implementing, reviewing their diffs (just because code runs doesn't mean it's actually correct), checking the impact of their changes, and taking their work further.
+I rely on LLMs to write code, run tests, and handle commits, but my real job is to steer the design, giving the models the right context on the architecture and theory I'm implementing, reviewing their diffs (just because code runs doesn't mean it's actually correct), checking the impact of their changes, and taking their work further.
 
 A program running without errors doesn't mean it's bug-free. Deeply understanding the code remains essential for three main reasons:
 - **Debugging**: How can you fix an issue if you don't understand how the system actually works under the hood?
