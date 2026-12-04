@@ -1,5 +1,5 @@
 # Antoine
- *BSc Student in Mathematics (Third year) & Auditing 3rd-year BSc Physics courses*
+ *BSc Student in Mathematics (Third year) & Auditing Physics courses*
 
 My favorite quote:
 > "Mathematics is the language of the universe."
@@ -40,10 +40,6 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 ### Experience
 
-- **Supervised Research Initiation Work (BSc Thesis)** — *University of Tours* (Current)
-  - Topic: **Brownian Motion and numerical simulations applied to Physics**.
-  - Modeling stochastic processes and implementing numerical schemes to simulate physical systems with the tools of Lebesgue Measure Theory
-
 - **Private Tutor – Mathematics & Physics**
   - Tutoring in Mathematics and Physics to high school students (from French or British systems), focusing on conceptual rigor and problem-solving methodology.
   - Providing advanced mathematics enrichment to prepare for French Classes Préparatoires aux Grandes Écoles (CPGE)
@@ -52,10 +48,10 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 - **B.Sc. in Pure Mathematics (Third Year)** — *University of Tours*
   - **Focus:** Measure Theory, Topology, Abstract Algebra, Probability Theory.
-  - Second year: Highest Honors (Ranked **5th/45**)
-  - First year (Math major, Computer Science minor): Honors (Ranked **6th/63**)
+  - Second year: Highest Honors
+  - First year (Math major, Computer Science minor): Honors 
 
-- **Auditing Student in Physics (Third Year)** — *University of Tours*
+- **Auditing Student (in particular in 3rd year BSc Physics)** — *University of Tours*
   - Building a strong foundation in applied physics and engineering principles.
 
 - **Baccalauréat (French High School Diploma)**
