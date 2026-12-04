@@ -48,8 +48,8 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 - **B.Sc. in Pure Mathematics (Third Year)** — *University of Tours*
   - **Focus:** Measure Theory, Topology, Abstract Algebra, Probability Theory.
-  - Second year: Highest Honors
-  - First year (Math major, Computer Science minor): Honors 
+  - Second year: **Highest Honors**
+  - First year (Math major, Computer Science minor): **Honors**
 
 - **Auditing Student (in particular in 3rd year BSc Physics)** — *University of Tours*
   - Building a strong foundation in applied physics and engineering principles.
