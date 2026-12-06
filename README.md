@@ -1,5 +1,5 @@
 # Antoine
- *BSc Student in Mathematics (Third year) & Auditing Physics courses*
+ *3rd-Year B.Sc. Mathematics Student & Auditing Physics courses*
 
 My favorite quote:
 > "Mathematics is the language of the universe."
