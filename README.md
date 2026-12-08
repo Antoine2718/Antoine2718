@@ -46,7 +46,7 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 ### Education & Background
 
-- **B.Sc. in Pure Mathematics (Third Year)** — *University of Tours*
+- **B.Sc. in Mathematics (Third Year)** — *University of Tours*
   - **Focus:** Measure Theory, Topology, Abstract Algebra, Probability Theory.
   - Second year: **Highest Honors**
   - First year (Math major, Computer Science minor): **Honors**
