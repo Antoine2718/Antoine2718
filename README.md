@@ -56,3 +56,6 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 - **Baccalauréat (French High School Diploma)**
   - *Highest Honors with Jury's Congratulations* (Mention Très Bien avec les Félicitations du jury).
+
+### Hobbies 
+🖋️Writing, 🏌🏼‍♂️Golf, and sometimes ⚓️Sailing, ♟️Chess 
