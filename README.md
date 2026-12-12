@@ -16,9 +16,11 @@
 - **Correctness before cleverness** — Sound mathematics and rigorous logic over speculative tricks.
 
 ### Tools & Languages
-- **Languages:** Python, C/C++, Lean 4, OCaml
-- **ML & Python Scientific:** PyTorch, NumPy, SciPy, Matplotlib
-- **Modeling & Simulation:** MATLAB, Simulink
+- **Strong:** Python (NumPy, SciPy, PyTorch), C++ (compile-time
+  programming, type traits and SFINAE, CRTP)
+- **Working knowledge:** OCaml, Lean 4
+- **Basics:** Rust, Haskell
+- **Other tools:** Matplotlib, MATLAB/Simulink
 
 ### Philosophy at the age of AI
 
