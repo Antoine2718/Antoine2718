@@ -1,30 +1,26 @@
 # Antoine
  *3rd-Year B.Sc. Mathematics Student & Auditing Physics courses*
 
-My favorite quote:
-> "Mathematics is the language of the universe."
-> (Galileo)
-
-### 📖 Interests
+### Interests
 
 - **World Models & Physical AI** (Latent dynamics, self-supervised learning, embodied simulation)
 - **Scientific Machine Learning & PINNs** (Physics-Informed Neural Networks, numerical analysis, mathematical modeling)
 - **3D Computer Vision & On-board AI** (Spatial representation, model compression, inference optimization)
 - **AI Safety & Formal Verification** (Neural network verification, provable guarantees, interactive theorem proving)
 
-### 🧪 Engineering Philosophy
+### Engineering Philosophy
 > "Get the sense, not just the sentence."
 - **First-principles thinking** — Deconstruct problems to their fundamental truths.
 - **Minimalism over abstraction** — Avoid unnecessary layers; keep systems reasoned and transparent.
 - **Performance as a feature** — Respect compute, memory limits, and hardware reality.
 - **Correctness before cleverness** — Sound mathematics and rigorous logic over speculative tricks.
 
-### 🛠️ Tools & Languages
+### Tools & Languages
 - **Languages:** Python, C/C++, Lean 4, OCaml
 - **ML & Python Scientific:** PyTorch, NumPy, SciPy, Matplotlib
 - **Modeling & Simulation:** MATLAB, Simulink
 
-### 🔬 Philosophy at the age of AI
+### Philosophy at the age of AI
 
 I rely on LLMs to write code, run tests, and handle commits, but my real job is to steer the design, giving the models the right context on the architecture and theory I'm implementing, reviewing their diffs (just because code runs doesn't mean it's actually correct), checking the impact of their changes, and taking their work further.
 
