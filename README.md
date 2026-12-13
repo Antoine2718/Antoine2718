@@ -46,7 +46,7 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 - **Private Tutor – Mathematics & Physics**
   - Tutoring in Mathematics and Physics to high school students (from French or British systems), focusing on conceptual rigor and problem-solving methodology.
-  - Providing advanced mathematics enrichment to prepare for French Classes Préparatoires aux Grandes Écoles (CPGE)
+  - Providing advanced mathematics enrichment to prepare for French Classes Préparatoires aux Grandes Écoles (CPGE). Not only to know the theory, but to know how to mobilize one's knowledge under time constraints.
 
 ### Education & Background
 
