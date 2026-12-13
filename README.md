@@ -2,11 +2,15 @@
  *3rd-Year B.Sc. Mathematics Student & Auditing Physics courses*
 
 ### Interests
+- **Numerical simulation and physical modelling**: PDE-based models,
+  discretisation, validation against reference solvers
+- **Scientific machine learning**: surrogate models, neural operators and
+  physics-informed networks for physical systems
 
-- **World Models & Physical AI** (Latent dynamics, self-supervised learning, embodied simulation)
-- **Scientific Machine Learning & PINNs** (Physics-Informed Neural Networks, numerical analysis, mathematical modeling)
-- **3D Computer Vision & On-board AI** (Spatial representation, model compression, inference optimization)
-- **AI Safety & Formal Verification** (Neural network verification, provable guarantees, interactive theorem proving)
+**Also exploring:** world models and physical AI (latent dynamics,
+self-supervised learning), 3D computer vision and on-board inference
+(model compression, inference optimisation), and formal verification of
+neural networks with interactive theorem proving.
 
 ### Engineering Philosophy
 > "Get the sense, not just the sentence."
