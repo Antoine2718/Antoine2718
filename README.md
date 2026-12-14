@@ -52,6 +52,7 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 - **B.Sc. in Mathematics (Third Year)** — *University of Tours*
   - **Focus:** Measure Theory, Topology, Abstract Algebra, Probability Theory.
+  - Third year (Fundamental Mathematics Track): Currently
   - Second year: **Highest Honors (mention Très Bien)**
   - First year (Math major, Computer Science minor): **Honors (mention Bien)**
 
