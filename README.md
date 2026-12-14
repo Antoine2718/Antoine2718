@@ -45,15 +45,15 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 ### Experience
 
 - **Private Tutor – Mathematics & Physics**
-  - Tutoring in Mathematics and Physics to high school students (from French or British systems), focusing on conceptual rigor and problem-solving methodology.
+  - Tutoring in Mathematics and Physics to high school students from French or British systems, focusing on conceptual rigor and problem-solving methodology.
   - Providing advanced mathematics enrichment to prepare for French Classes Préparatoires aux Grandes Écoles (CPGE). Not only to know the theory, but to know how to mobilize one's knowledge under time constraints.
 
 ### Education & Background
 
 - **B.Sc. in Mathematics (Third Year)** — *University of Tours*
   - **Focus:** Measure Theory, Topology, Abstract Algebra, Probability Theory.
-  - Second year: **Highest Honors**
-  - First year (Math major, Computer Science minor): **Honors**
+  - Second year: **Highest Honors (mention Très Bien)**
+  - First year (Math major, Computer Science minor): **Honors (mention Bien)**
 
 - **Auditing Student (in particular in 3rd year BSc Physics)** — *University of Tours*
   - Building a strong foundation in applied physics and engineering principles.
