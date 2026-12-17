@@ -56,7 +56,7 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
   - Second year: **Highest Honors (mention Très Bien)**
   - First year (Math major, Computer Science minor): **Honors (mention Bien)**
 
-- **Auditing Student (in particular in 3rd year BSc Physics)** — *University of Tours*
+- **Auditing Student follow up of 3rd year BSc Physics** — *University of Tours*
   - Building a strong foundation in applied physics and engineering principles.
 
 - **Baccalauréat (French High School Diploma)**
