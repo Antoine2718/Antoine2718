@@ -46,9 +46,9 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 ### Experience
 
-- **Private Tutor – Mathematics for Undergraduate (CPGE) & French/British High School Students**
-  - Tutored high school students (French & British curricula) in Mathematics and Physics, focusing on conceptual rigor and problem-solving methodology.
-  - Provided advanced mathematics coaching to undergraduate students in Classes Préparatoires aux Grandes Écoles (CPGE), **training them to apply knowledge effectively under time constraints.**
+- **Private Tutor – Mathematics & Physics**
+  - Tutored high school students (from French or British system) in Mathematics and Physics, focusing on conceptual rigor and problem-solving methodology.
+  - Provided advanced mathematics coaching for Classes Préparatoires aux Grandes Écoles (CPGE), **training them to apply knowledge effectively under time constraints.**
 
 ### Education & Background
 
