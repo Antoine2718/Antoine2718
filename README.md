@@ -28,6 +28,8 @@ neural networks with interactive theorem proving.
 - **Basics:** Rust, Haskell
 - **Other tools:** Matplotlib, MATLAB/Simulink
 
+Fun fact: I did my first C program at the age of 12 for my mother's computer which was slow
+
 ### Philosophy at the age of AI
 
 I rely on LLMs to write code, run tests, and handle commits, but my real job is to steer the design, giving the models the right context on the architecture and theory I'm implementing, reviewing their diffs (just because code runs doesn't mean it's actually correct), checking the impact of their changes, and taking their work further.
