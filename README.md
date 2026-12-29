@@ -28,7 +28,7 @@ neural networks with interactive theorem proving.
 - **Basics:** Rust, Haskell
 - **Other tools:** Matplotlib, MATLAB/Simulink
 
-Fun fact: I did my first C program at the age of 12 for my mother's computer which was slow
+Fun fact: I wrote my first C program at age 12 to build a utility for my mom's slow computer
 
 ### Philosophy at the age of AI
 
