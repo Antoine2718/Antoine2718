@@ -1,7 +1,7 @@
 # Antoine
  *3rd-Year B.Sc. Mathematics Student & Auditing Physics courses*
 
-I work on **Physical Modeling, Scientific Computing & Applied Probability**: building models of physical systems and validating them against reference solutions.
+I **mainly** work on **Physical Modeling, Scientific Computing & Applied Probability**: building models of physical systems and validating them against reference solutions.
 
 ### Interests
 - **Numerical simulation and physical modelling**: PDE-based models,
