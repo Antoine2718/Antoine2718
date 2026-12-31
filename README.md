@@ -4,6 +4,8 @@
 I **mainly** work on **Physical Modeling, Scientific Computing & Applied Probability**: building models of physical systems and validating them against reference solutions.
 I'm also interested in **AI safety**. 
 
+![Top langages](https://gh-stats.com)
+
 ### Interests
 - **Numerical simulation and physical modelling**: PDE-based models,
   discretisation, validation against reference solvers
