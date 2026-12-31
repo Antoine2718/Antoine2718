@@ -24,8 +24,8 @@ neural networks with interactive theorem proving.
 
 ### Tools & Languages
 - **Strong:** Python (NumPy, SciPy, PyTorch), C++ (compile-time
-  programming, type traits and SFINAE, CRTP)
-- **Working knowledge:** Rust, OCaml, Lean 4
+  programming, type traits and SFINAE, CRTP), Rust
+- **Working knowledge:** OCaml, Lean 4
 - **Basics:** Haskell
 - **Other tools:** Matplotlib, MATLAB/Simulink
 
