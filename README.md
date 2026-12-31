@@ -64,3 +64,8 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 - **Baccalauréat (French High School Diploma)**
   - *Highest Honors with Jury's Congratulations* (Mention Très Bien avec les Félicitations du jury).
+
+### Languages
+- French (native)
+- English (B2/C1)
+I would like to learn Icelandic
