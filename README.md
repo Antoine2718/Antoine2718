@@ -4,7 +4,7 @@
 I **mainly** work on **Physical Modeling, Scientific Computing & Applied Probability**: building models of physical systems and validating them against reference solutions.
 I'm also interested in **AI safety**. 
 
-![Top langages](https://gh-stats.com)
+![Langages les plus utilisés](github-stats-extended.vercel.app/api/top-langs/?username=Antoine2718&layout=pie)
 
 ### Interests
 - **Numerical simulation and physical modelling**: PDE-based models,
