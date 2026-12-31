@@ -68,4 +68,4 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 ### Languages
 - French (native)
 - English (B2/C1)
-I would like to learn Icelandic
+- German (some basics)
