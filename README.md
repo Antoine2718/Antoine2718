@@ -53,13 +53,13 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 ### Education & College background
 
-- **B.Sc. in Mathematics (Third Year)** — *University of Tours*
+- **B.Sc. in Mathematics (Third Year)**
   - **Focus:** Measure Theory, Topology, Abstract Algebra, Probability Theory.
   - Third year (Fundamental Mathematics Track): Currently
   - Second year: **Highest Honors (mention Très Bien)**
   - First year (Math major, Computer Science minor): **Honors (mention Bien)**
 
-- **Auditing Student follow up of 3rd year BSc Physics** — *University of Tours*
+- **Auditing Student follow up of 3rd year BSc Physics**
   - Building a strong foundation in applied physics and engineering principles.
 
 ### Languages
