@@ -51,7 +51,7 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
   - Tutored high school students (from French or British system) in Mathematics and Physics, focusing on conceptual rigor and problem-solving methodology.
   - Provided advanced mathematics coaching for Classes Préparatoires aux Grandes Écoles (CPGE), **training them to apply knowledge effectively under time constraints.**
 
-### Education & Background
+### Education & College background
 
 - **B.Sc. in Mathematics (Third Year)** — *University of Tours*
   - **Focus:** Measure Theory, Topology, Abstract Algebra, Probability Theory.
@@ -61,9 +61,6 @@ A program running without errors doesn't mean it's bug-free. Deeply understandin
 
 - **Auditing Student follow up of 3rd year BSc Physics** — *University of Tours*
   - Building a strong foundation in applied physics and engineering principles.
-
-- **Baccalauréat (French High School Diploma)**
-  - *Highest Honors with Jury's Congratulations* (Mention Très Bien avec les Félicitations du jury).
 
 ### Languages
 - French (native)
